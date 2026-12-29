@@ -1,0 +1,92 @@
+[
+  {
+    "industry": "AI & Compute",
+    "episodes_count": 5,
+    "status": "Heavily Covered",
+    "examples": "WTF is AI?, Dario Amodei, Sam Altman, Yann LeCun, Aravind Srinivas"
+  },
+  {
+    "industry": "Finance, Investing & Macro",
+    "episodes_count": 7,
+    "status": "Heavily Covered",
+    "examples": "Howard Marks, Ray Dalio, Ruchir Sharma, WTF is VC, Finance Ep 4"
+  },
+  {
+    "industry": "Consumer Brands, Beauty & F&B",
+    "episodes_count": 6,
+    "status": "Heavily Covered",
+    "examples": "Beauty/Skincare, Craft Beverages, Restaurants, Fashion/Home, Alcohol"
+  },
+  {
+    "industry": "Payments, Crypto & Fintech",
+    "episodes_count": 3,
+    "status": "Covered",
+    "examples": "WTF is Payments (PhonePe/Razorpay/NPCI), Brian Armstrong, Jay Kotak"
+  },
+  {
+    "industry": "Consumer Tech & E-commerce",
+    "episodes_count": 4,
+    "status": "Covered",
+    "examples": "Consumer Electronics, E-commerce, Gaming, Travel"
+  },
+  {
+    "industry": "Pharma, Health & Biotech",
+    "episodes_count": 4,
+    "status": "Covered",
+    "examples": "Mankind/Dr. Reddy's, Longevity, Kiran Mazumdar-Shaw, Health"
+  },
+  {
+    "industry": "Politics & Global Policy",
+    "episodes_count": 5,
+    "status": "Covered",
+    "examples": "PM Modi, Rishi Sunak, Ajay Banga, Omar Al Olama, Nikos Christodoulides"
+  },
+  {
+    "industry": "Defense, Space & Aerospace",
+    "episodes_count": 0,
+    "status": "MISSED GAP",
+    "examples": "Zero dedicated episodes on Indian private space/defense"
+  },
+  {
+    "industry": "Semiconductors & Chip Design",
+    "episodes_count": 0,
+    "status": "MISSED GAP",
+    "examples": "Zero dedicated episodes on India's fab/OSAT/semiconductor push"
+  },
+  {
+    "industry": "Logistics, Ports & Railways",
+    "episodes_count": 0,
+    "status": "MISSED GAP",
+    "examples": "Zero dedicated episodes on freight, cold-chain, or maritime"
+  },
+  {
+    "industry": "Agriculture & AgriTech",
+    "episodes_count": 0,
+    "status": "MISSED GAP",
+    "examples": "India's largest employer (~45% workforce) has 0 dedicated episodes"
+  },
+  {
+    "industry": "Quick Commerce (10-min Delivery)",
+    "episodes_count": 0,
+    "status": "MISSED GAP",
+    "examples": "Dunzo discussed post-mortem, but no Blinkit/Zepto/Instamart panel"
+  },
+  {
+    "industry": "Energy, Nuclear & Power Grids",
+    "episodes_count": 1,
+    "status": "Under-covered",
+    "examples": "Batteries covered, but no solar/nuclear/grid/discom episode"
+  },
+  {
+    "industry": "Cybersecurity & Digital Trust",
+    "episodes_count": 0,
+    "status": "MISSED GAP",
+    "examples": "Zero episodes despite massive UPI/digital fraud surface"
+  },
+  {
+    "industry": "Sports Business & IPL Economics",
+    "episodes_count": 0,
+    "status": "MISSED GAP",
+    "examples": "KL Rahul appeared on lifestyle, no episode on franchise/media rights"
+  }
+]

@@ -1,0 +1,6 @@
+transcripts/
+data/meta/
+data/mc_review.txt
+data/middle_class_raw_hits.json
+__pycache__/
+*.pyc

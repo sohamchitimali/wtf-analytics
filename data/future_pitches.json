@@ -1,0 +1,38 @@
+[
+  {
+    "topic": "WTF is Space & Defense?",
+    "missed_industry": "SpaceTech & Defense",
+    "suggested_guests": "Pawan Chandana (Skyroot), Awais Ahmed (Pixxel), Baba Kalyani (Bharat Forge), S. Somanath (ex-ISRO)",
+    "why_it_hits": "India's private space/defense export boom is completely untouched across all 68 episodes."
+  },
+  {
+    "topic": "WTF is Quick Commerce?",
+    "missed_industry": "10-Min Delivery & Urban Logistics",
+    "suggested_guests": "Albinder Dhindsa (Blinkit), Aadit Palicha (Zepto), Sriharsha Majety (Swiggy)",
+    "why_it_hits": "Direct sequel to 'Other Side of Entrepreneurship' (Dunzo) \u2014 unit economics of dark stores."
+  },
+  {
+    "topic": "WTF is Semiconductors?",
+    "missed_industry": "Chips & DeepTech Hardware",
+    "suggested_guests": "Ashwini Vaishnaw, Randhir Thakur (Tata Electronics), Lip-Bu Tan, Raja Koduri",
+    "why_it_hits": "AI compute was covered 5x from the software side, 0x from the silicon/fab side."
+  },
+  {
+    "topic": "WTF is Indian Agriculture?",
+    "missed_industry": "AgriTech & Food Supply Chain",
+    "suggested_guests": "Taranjeet Singh Bhamra (AgNext), Ananda Verma (Fasal), R.S. Sodhi (ex-Amul)",
+    "why_it_hits": "45%+ of India's workforce & Kishore Biyani's 'India 3' has 0 dedicated episodes."
+  },
+  {
+    "topic": "WTF is the Business of Sports?",
+    "missed_industry": "IPL, Broadcast & Sports Tech",
+    "suggested_guests": "Jay Shah / Arun Dhumal, Parth Jindal (JSW Sports), Harsh Jain (Dream11)",
+    "why_it_hits": "Multi-billion dollar media rights & franchise valuations untouched."
+  },
+  {
+    "topic": "WTF is Energy & Nuclear?",
+    "missed_industry": "Power Grids, Solar & SMRs",
+    "suggested_guests": "Sumant Sinha (ReNew), G.V. Sanjay Reddy, Dr. Anil Kakodkar",
+    "why_it_hits": "AI data centers need power; Nikhil covered batteries (1h10m) but not generation/grids."
+  }
+]

@@ -1,0 +1,16 @@
+industry,episodes_count,status,examples
+AI & Compute,5,Heavily Covered,"WTF is AI?, Dario Amodei, Sam Altman, Yann LeCun, Aravind Srinivas"
+"Finance, Investing & Macro",7,Heavily Covered,"Howard Marks, Ray Dalio, Ruchir Sharma, WTF is VC, Finance Ep 4"
+"Consumer Brands, Beauty & F&B",6,Heavily Covered,"Beauty/Skincare, Craft Beverages, Restaurants, Fashion/Home, Alcohol"
+"Payments, Crypto & Fintech",3,Covered,"WTF is Payments (PhonePe/Razorpay/NPCI), Brian Armstrong, Jay Kotak"
+Consumer Tech & E-commerce,4,Covered,"Consumer Electronics, E-commerce, Gaming, Travel"
+"Pharma, Health & Biotech",4,Covered,"Mankind/Dr. Reddy's, Longevity, Kiran Mazumdar-Shaw, Health"
+Politics & Global Policy,5,Covered,"PM Modi, Rishi Sunak, Ajay Banga, Omar Al Olama, Nikos Christodoulides"
+"Defense, Space & Aerospace",0,MISSED GAP,Zero dedicated episodes on Indian private space/defense
+Semiconductors & Chip Design,0,MISSED GAP,Zero dedicated episodes on India's fab/OSAT/semiconductor push
+"Logistics, Ports & Railways",0,MISSED GAP,"Zero dedicated episodes on freight, cold-chain, or maritime"
+Agriculture & AgriTech,0,MISSED GAP,India's largest employer (~45% workforce) has 0 dedicated episodes
+Quick Commerce (10-min Delivery),0,MISSED GAP,"Dunzo discussed post-mortem, but no Blinkit/Zepto/Instamart panel"
+"Energy, Nuclear & Power Grids",1,Under-covered,"Batteries covered, but no solar/nuclear/grid/discom episode"
+Cybersecurity & Digital Trust,0,MISSED GAP,Zero episodes despite massive UPI/digital fraud surface
+Sports Business & IPL Economics,0,MISSED GAP,"KL Rahul appeared on lifestyle, no episode on franchise/media rights"
