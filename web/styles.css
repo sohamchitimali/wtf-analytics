@@ -223,7 +223,7 @@ h2 {
   margin: 0 0 26px;
   font-size: clamp(18.5px, 2.2vw, 22px);
   line-height: 1.48;
-  font-weight: 600;
+  font-weight: 400;
 }
 
 .subtitle em {
