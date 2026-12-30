@@ -20,9 +20,14 @@ async function loadAll() {
     { val: `${(totalWords / 1e6).toFixed(2)}M`, lbl: "Spoken Words Indexed" },
     { val: `${guestClaims} (+Host)`, lbl: "Middle-Class Upbringing Claims" },
     { val: financials.length, lbl: "Financial & Valuation Claims" },
+    { val: `${degrees.length} Founders`, lbl: "Valuation vs. Degrees Graph ↓", href: "#degrees" },
   ];
   document.getElementById("kpis").innerHTML = kpis
-    .map((k) => `<div class="kpi"><div class="val">${k.val}</div><div class="lbl">${k.lbl}</div></div>`)
+    .map((k) =>
+      k.href
+        ? `<a class="kpi kpi-link" href="${k.href}"><div class="val">${k.val}</div><div class="lbl">${k.lbl}</div></a>`
+        : `<div class="kpi"><div class="val">${k.val}</div><div class="lbl">${k.lbl}</div></div>`
+    )
     .join("");
 
   // Middle class cards
