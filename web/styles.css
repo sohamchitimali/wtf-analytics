@@ -71,6 +71,25 @@ a:hover {
   color: var(--wtf-ink);
 }
 
+.hero-topbar {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 10px;
+}
+
+.built-by {
+  display: inline-block;
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-size: 11.5px;
+  font-weight: 500;
+  color: var(--wtf-ink);
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  box-shadow: 2px 2px 0 var(--border);
+  padding: 5px 11px;
+  border-radius: 999px;
+}
+
 .hero-brand {
   display: flex;
   align-items: center;
