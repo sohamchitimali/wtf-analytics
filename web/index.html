@@ -27,7 +27,9 @@
         </div>
       </div>
       <div class="hero-brand">
-        <img class="hero-logo" src="wtf-logo.svg" alt="WTF — Sparked by Curiosity" />
+        <div class="hero-logo-wrap">
+          <img class="hero-logo" src="wtf-logo.svg" alt="WTF — Sparked by Curiosity" />
+        </div>
         <div class="hero-title-wrap">
           <div class="badge">GROUND TRUTH • 68 FULL EPISODES • 142.0 HOURS</div>
           <h1>WTF Analytics</h1>
@@ -36,6 +38,23 @@
       <p class="subtitle">
         Answering Kishore Biyani's challenge (<em>"We should run an AI on all your podcasts and see how many guests said 'I'm from middle class'"</em>) + 673 financial claims, industry gaps &amp; future guest pitches.
       </p>
+
+      <div class="answer-spotlight" id="answer-spotlight">
+        <button type="button" class="answer-trigger" id="answer-toggle" aria-expanded="false" aria-controls="answer-founders-panel">
+          <div class="answer-main">
+            <span class="pill answer-pill">THE VERIFIED ANSWER</span>
+            <div class="answer-headline">
+              <strong>15 Guests (+ Nikhil Kamath)</strong> claimed a middle-class upbringing — <strong>22% of all 68 episodes</strong>
+            </div>
+            <div class="answer-sub">Peaked on <em>Ep #5: EdTech</em> where 3/3 guests + Nikhil all said it.</div>
+          </div>
+          <span class="answer-cta" id="answer-cta-label">Click to see all 15 founders ▾</span>
+        </button>
+        <div class="answer-founders-panel" id="answer-founders-panel" hidden>
+          <div class="answer-founders-grid" id="answer-founders-list"></div>
+        </div>
+      </div>
+
       <div class="kpi-grid" id="kpis"></div>
       <div class="cta-row">
         <a class="btn primary" href="#middle-class">Middle Class Fact-Check</a>

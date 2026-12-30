@@ -18,7 +18,6 @@ async function loadAll() {
     { val: `${totalHrs.toFixed(1)} hrs`, lbl: "Total Runtime" },
     { val: `${(totalViews / 1e6).toFixed(1)}M`, lbl: "Total YouTube Views" },
     { val: `${(totalWords / 1e6).toFixed(2)}M`, lbl: "Spoken Words Indexed" },
-    { val: `${guestClaims} (+Host)`, lbl: "Middle-Class Upbringing Claims" },
     { val: financials.length, lbl: "Financial & Valuation Claims" },
     { val: `${degrees.length} Founders`, lbl: "Valuation vs. Degrees Graph ↓", href: "#degrees" },
   ];
@@ -29,6 +28,29 @@ async function loadAll() {
         : `<div class="kpi"><div class="val">${k.val}</div><div class="lbl">${k.lbl}</div></div>`
     )
     .join("");
+
+  // Expandable Answer Spotlight Founders List
+  document.getElementById("answer-founders-list").innerHTML = mc
+    .map(
+      (m) => `
+    <div class="mini-founder">
+      <strong>${m.speaker}</strong>
+      <div class="detail">${m.role_company}</div>
+      <div class="quote" style="font-size:12px;">"${m.exact_quote}"</div>
+      <a href="${m.youtube_url}" target="_blank" rel="noopener">${m.timestamp} ↗</a>
+    </div>`
+    )
+    .join("");
+
+  const answerToggle = document.getElementById("answer-toggle");
+  const answerPanel = document.getElementById("answer-founders-panel");
+  const answerCta = document.getElementById("answer-cta-label");
+  answerToggle.addEventListener("click", () => {
+    const open = answerToggle.getAttribute("aria-expanded") === "true";
+    answerToggle.setAttribute("aria-expanded", String(!open));
+    answerPanel.hidden = open;
+    answerCta.textContent = open ? "Click to see all 15 founders ▾" : "Hide founders ▴";
+  });
 
   // Middle class cards
   const renderMc = (q = "") => {
