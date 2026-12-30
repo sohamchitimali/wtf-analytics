@@ -17,7 +17,14 @@
   <header class="hero">
     <div class="container">
       <div class="hero-topbar">
-        <span class="built-by">Built by <strong>Soham Chitimali</strong></span>
+        <a class="top-pill brand-pill" href="https://sohamchitimali.pages.dev/" target="_blank" rel="noopener">Built by <strong>Soham Chitimali</strong> ↗</a>
+        <div class="top-links">
+          <a class="top-pill" href="https://sohamchitimali.pages.dev/" target="_blank" rel="noopener">Portfolio ↗</a>
+          <a class="top-pill" href="https://www.linkedin.com/in/sohamchitimali" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a class="top-pill" href="https://github.com/sohamchitimali" target="_blank" rel="noopener">GitHub ↗</a>
+          <a class="top-pill kofi-pill" href="https://ko-fi.com/sohamchitimali" target="_blank" rel="noopener">☕ Ko-fi ↗</a>
+          <button type="button" class="top-pill upi-pill" id="open-upi">GPay / UPI QR</button>
+        </div>
       </div>
       <div class="hero-brand">
         <img class="hero-logo" src="wtf-logo.svg" alt="WTF — Sparked by Curiosity" />
@@ -32,6 +39,7 @@
       <div class="kpi-grid" id="kpis"></div>
       <div class="cta-row">
         <a class="btn primary" href="#middle-class">Middle Class Fact-Check</a>
+        <a class="btn" href="#degrees">Valuation vs. Degrees</a>
         <a class="btn" href="#financials">673 Financial Claims</a>
         <a class="btn" href="#pitches">Missed Industries &amp; Pitches</a>
         <a class="btn" href="data/csv/episodes_master.csv" download>Download Episodes CSV</a>
@@ -51,6 +59,40 @@
         <input id="mc-search" type="search" placeholder="Filter by guest, quote, or detail..." />
       </div>
       <div class="card-grid" id="mc-cards"></div>
+    </section>
+
+    <section id="degrees" class="section">
+      <div class="section-head">
+        <div>
+          <h2>Company Valuation vs. Founder Degree Tier</h2>
+          <p class="muted">
+            Inspired by <em>Vinod Khosla: College Degrees Are Becoming Useless</em> (People by WTF Ep. 12). Plotting 28 WTF founders &amp; CEOs by education tier against company valuation (log scale) and whether they claimed a middle-class upbringing.
+          </p>
+        </div>
+        <a class="btn" href="data/csv/guests_degrees.csv" download>Download Guests &amp; Degrees CSV</a>
+      </div>
+      <div class="kpi-grid" id="degree-kpis"></div>
+      <div class="degree-controls">
+        <div class="series-pills" id="degree-filters">
+          <button type="button" class="filter-pill active" data-filter="all">All Founders (28)</button>
+          <button type="button" class="filter-pill" data-filter="0">Dropout / No Degree</button>
+          <button type="button" class="filter-pill" data-filter="1">Tier 2 / Regional</button>
+          <button type="button" class="filter-pill" data-filter="2">Tier 1 (IIT / IIM / Ivy)</button>
+          <button type="button" class="filter-pill" data-filter="mc">Claimed "Middle Class"</button>
+        </div>
+        <div class="chart-legend">
+          <span><i class="dot dot-mc"></i> Claimed Middle Class</span>
+          <span><i class="dot dot-non"></i> No MC Claim</span>
+        </div>
+      </div>
+      <div class="degree-layout">
+        <div class="chart-card" id="degree-chart"></div>
+        <div class="card detail-card" id="degree-detail">
+          <div class="pill">INTERACTIVE INSPECTOR</div>
+          <strong>Click or hover any bubble</strong>
+          <p class="detail">Inspect the founder's alma mater, company valuation, middle-class claim status, and jump straight to their WTF episode.</p>
+        </div>
+      </div>
     </section>
 
     <section id="series-breakdown" class="section">
@@ -116,8 +158,24 @@
   </main>
 
   <footer class="footer container">
-    Built from 68 full-length YouTube transcripts &amp; metadata • <a href="data/csv/middle_class_claims.csv" download>middle_class_claims.csv</a> • <a href="data/csv/financial_claims.csv" download>financial_claims.csv</a> • <a href="data/csv/future_pitches.csv" download>future_pitches.csv</a>
+    Built by <a href="https://sohamchitimali.pages.dev/" target="_blank" rel="noopener">Soham Chitimali</a> • <a href="https://ko-fi.com/sohamchitimali" target="_blank" rel="noopener">Ko-fi</a> • <a href="data/csv/guests_degrees.csv" download>guests_degrees.csv</a> • <a href="data/csv/middle_class_claims.csv" download>middle_class_claims.csv</a> • <a href="data/csv/financial_claims.csv" download>financial_claims.csv</a> • <a href="data/csv/future_pitches.csv" download>future_pitches.csv</a>
   </footer>
+
+  <dialog id="upi-dialog" class="upi-dialog" aria-labelledby="upi-title">
+    <div class="upi-head">
+      <h3 id="upi-title">Support Soham via Google Pay / UPI</h3>
+      <button type="button" class="close-btn" id="close-upi" aria-label="Close">✕</button>
+    </div>
+    <img class="upi-qr" src="gpay-qr.jpg" alt="Google Pay UPI QR Code for Soham Chitimali (sohamchitimali@okaxis)" />
+    <div class="upi-id-row">
+      <code>sohamchitimali@okaxis</code>
+      <button type="button" class="btn" id="copy-upi">Copy UPI ID</button>
+    </div>
+    <div class="upi-actions">
+      <a class="btn primary" href="upi://pay?pa=sohamchitimali@okaxis&amp;pn=Soham%20Chitimali">Open UPI App</a>
+      <a class="btn" href="https://ko-fi.com/sohamchitimali" target="_blank" rel="noopener">☕ Support on Ko-fi ↗</a>
+    </div>
+  </dialog>
 
   <script src="app.js"></script>
 </body>

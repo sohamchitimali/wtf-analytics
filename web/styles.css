@@ -73,21 +73,58 @@ a:hover {
 
 .hero-topbar {
   display: flex;
-  justify-content: flex-end;
-  margin-bottom: 10px;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 14px;
 }
 
-.built-by {
-  display: inline-block;
+.top-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-left: auto;
+}
+
+.top-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
   font-family: "JetBrains Mono", ui-monospace, monospace;
   font-size: 11.5px;
-  font-weight: 500;
+  font-weight: 600;
   color: var(--wtf-ink);
   background: var(--surface);
   border: 1.5px solid var(--border);
   box-shadow: 2px 2px 0 var(--border);
   padding: 5px 11px;
   border-radius: 999px;
+  cursor: pointer;
+  text-decoration: none;
+  transition: transform 0.1s ease, box-shadow 0.1s ease, background-color 0.1s ease;
+}
+
+.top-pill:hover {
+  text-decoration: none;
+  color: var(--wtf-ink);
+  background: var(--wtf-yellow);
+  transform: translate(-1px, -1px);
+  box-shadow: 3px 3px 0 var(--border);
+}
+
+.top-pill.kofi-pill {
+  background: var(--wtf-yellow);
+}
+
+.top-pill.upi-pill {
+  background: var(--wtf-ink);
+  color: #ffffff;
+}
+
+.top-pill.upi-pill:hover {
+  background: var(--wtf-red);
+  color: #ffffff;
 }
 
 .hero-brand {
@@ -344,6 +381,168 @@ tbody tr:hover { background: rgba(233, 182, 57, 0.14); }
   color: var(--muted);
   font-family: "JetBrains Mono", ui-monospace, monospace;
   font-size: 12px;
+}
+
+/* Valuation vs. Degree Tier Chart */
+.degree-controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 14px 0 16px;
+}
+
+.filter-pill {
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-size: 11.5px;
+  font-weight: 700;
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: 1.5px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  cursor: pointer;
+  box-shadow: 2px 2px 0 var(--border);
+}
+
+.filter-pill:hover {
+  background: var(--wtf-yellow);
+}
+
+.filter-pill.active {
+  background: var(--wtf-ink);
+  color: #ffffff;
+}
+
+.chart-legend {
+  display: flex;
+  gap: 16px;
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.chart-legend span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.dot {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: 1.5px solid var(--border);
+}
+
+.dot-mc { background: var(--wtf-green); }
+.dot-non { background: var(--wtf-yellow); }
+
+.degree-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 2.2fr) minmax(260px, 1fr);
+  gap: 16px;
+  align-items: start;
+}
+
+@media (max-width: 860px) {
+  .degree-layout { grid-template-columns: 1fr; }
+}
+
+.chart-card {
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: 8px;
+  padding: 14px;
+  box-shadow: 3px 3px 0 var(--border);
+  overflow-x: auto;
+}
+
+.chart-card svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.chart-bubble {
+  cursor: pointer;
+  transition: transform 0.12s ease;
+}
+
+.detail-card {
+  min-height: 220px;
+}
+
+/* Google Pay / UPI Dialog */
+.upi-dialog {
+  border: 2px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface);
+  color: var(--text);
+  padding: 20px;
+  max-width: 380px;
+  width: calc(100% - 32px);
+  box-shadow: 6px 6px 0 var(--border);
+}
+
+.upi-dialog::backdrop {
+  background: rgba(11, 14, 12, 0.6);
+  backdrop-filter: blur(3px);
+}
+
+.upi-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.upi-head h3 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.close-btn {
+  background: var(--surface-alt);
+  border: 1.5px solid var(--border);
+  border-radius: 6px;
+  width: 30px;
+  height: 30px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.upi-qr {
+  width: 100%;
+  max-width: 280px;
+  display: block;
+  margin: 0 auto 14px;
+  border-radius: 8px;
+  border: 1.5px solid var(--border);
+}
+
+.upi-id-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  background: var(--surface-alt);
+  border: 1px solid var(--border-soft);
+  padding: 8px 10px;
+  border-radius: 6px;
+  margin-bottom: 14px;
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-size: 12.5px;
+}
+
+.upi-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
 }
 
 @media (forced-colors: active) {
